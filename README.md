@@ -1,4 +1,4 @@
-# Friendly Fraud Detection with Machine Learning, Deep Learning and Causal Inference
+# Friendly Fraud Detection with Machine Learning, Deep Learning and Causal Inference 
 
 **MSc Data Science dissertation (Distinction) · Leeds Beckett University · 2026**
 
